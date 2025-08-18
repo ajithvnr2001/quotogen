@@ -1125,6 +1125,8 @@ export default App;
 
 ---
 
+---
+
 ## frontend/src/index.css
 ```css
 @tailwind base;
